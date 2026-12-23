@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas, On The House winners | Liquid Home</title>
+<meta name="description" content="See who has won so far in the Liquid Home Christmas, On The House promotion. New names are added after every weekly, monthly and Grand Final draw.">
+<!-- BEFORE THE PAGE GOES LIVE
+     Fill in TERMS_LINK at the end of winners.js, so that people can open the full terms.
+     Then search this file for "DRAFT" and do what each of the three notes says. Delete this note last. -->
+<!-- DRAFT 1: delete this note and the line below it, so that search engines can list the page. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1d52">
+<!-- DRAFT 2: these lines make the preview people see when the link is shared on WhatsApp or Facebook.
+     In the og:image line, change the picture's address to match the page's new home. Then delete this note. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Liquid Home">
+<meta property="og:title" content="Christmas, On The House winners">
+<meta property="og:description" content="Congratulations to our winners! See who has won so far. New names are added after each draw.">
+<meta property="og:image" content="https://pythonical.github.io/christmas-on-the-house/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A house strung with Christmas lights, with the words Congratulations to our winners">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Montserrat;font-weight:400 900;font-display:swap;src:url(assets/fonts/montserrat-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Montserrat;font-weight:400 900;font-display:swap;src:url(assets/fonts/montserrat-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  color-scheme:light;
+  --night:#0d1d52;
+  --navy:#273c88;
+  --ink:#132463;
+  --soft:#4b5786;
+  --line:#7d89bb;
+  --orange:#f89e3c;
+  --gutter:max(5vw,16px);
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:500 1rem/1.55 Montserrat,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+ul{list-style:none;list-style-type:""}   /* the empty text keeps screen readers on iPhones announcing these as lists */
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin-inline:auto}
+
+.draft{padding:8px var(--gutter);background:#ffefdc;font-size:.875rem;font-weight:600;text-align:center;text-wrap:balance}
+
+/* Header */
+header{padding:14px var(--gutter)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header img{display:block;width:136px;height:auto}
+header nav{display:flex;gap:28px;font-weight:600;font-size:.9375rem}
+header nav a{text-decoration:none;padding-block:10px}
+header nav a:hover{text-decoration:underline}
+
+/* The house */
+.scene{position:relative;padding:clamp(78px,11vw,142px) max(3vw,10px) clamp(36px,5vw,64px);background:linear-gradient(180deg,#0d1d52 0,#1f3179 40%,#6a3f5c 64%,#d66a30 86%,var(--orange) 100%)}
+#art{position:absolute;inset:0;width:100%;height:100%}
+.house{position:relative;max-width:1120px;margin-inline:auto;padding:clamp(30px,3.6vw,42px) clamp(12px,2.2vw,26px) clamp(12px,2.2vw,26px);text-align:center;color:#fff}
+.badge{display:block;width:clamp(210px,27vw,292px);max-width:100%;height:auto;margin-inline:auto}
+h1{overflow-wrap:anywhere;margin-top:clamp(14px,1.8vw,20px);font-size:min(8.75vw,clamp(1.75rem,4.3vw,3rem))}
+.count{max-width:64ch;text-wrap:balance;margin:10px auto 0;font-size:clamp(1rem,1.5vw,1.125rem);color:#dbe3ff}
+.panel{margin-top:clamp(18px,2.4vw,28px);padding:clamp(18px,2.6vw,32px);border-radius:16px;background:#fff;color:var(--ink);text-align:left}
+
+/* Winners */
+.top{display:flex;flex-direction:row-reverse;align-items:flex-start;justify-content:space-between;gap:20px 32px}
+.top h2{font-size:clamp(1.5rem,2.7vw,2rem)}
+.sub{margin-top:6px;color:var(--soft)}
+.find{flex:0 0 280px}
+.find label{display:block;margin-bottom:6px;font-size:.875rem;font-weight:600}
+.find input{width:100%;height:2.875rem;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:#fff;color:inherit;font:inherit;font-weight:600}
+.find input:focus{outline:3px solid var(--navy);outline-offset:1px;border-color:var(--navy)}
+.weeks{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-weight:700}
+.weeks span{margin-right:4px}
+.weeks a{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid var(--line);border-radius:50%;text-decoration:none}
+.weeks a:hover{border-color:var(--navy)}
+.weeks a[aria-current]{border-color:var(--orange);background:var(--orange);box-shadow:0 0 0 5px #fde6cb}
+.names{margin-top:clamp(16px,2vw,24px);columns:3 230px;column-gap:32px}
+.names:empty{min-height:280px}
+.names li{position:relative;break-inside:avoid;padding:8px 0 8px 28px;font-size:1.0625rem;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.names li::before{content:"";position:absolute;left:5px;top:calc(8px + .675em - 4px);width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 5px 3px #f89e3c66}
+.names small{display:block;font-size:.875rem;font-weight:500;color:var(--soft)}
+.claim{margin-top:clamp(16px,2vw,24px);padding-top:18px;border-top:2px solid #e4e8f5;color:var(--soft)}
+.claim b,.claim a{color:var(--ink)}
+.claim a{font-weight:700}
+
+/* Grand Final and monthly draws */
+.draws{padding:clamp(20px,3vw,40px) var(--gutter) clamp(56px,7vw,92px);background:var(--orange)}
+.draws .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,88px)}
+.draws h2{font-size:min(15vw,clamp(2.75rem,8.4vw,6rem));font-weight:900;line-height:.94;letter-spacing:-.01em}
+.draws .lead{margin-top:20px;max-width:34ch;font-size:clamp(1.125rem,1.9vw,1.375rem);font-weight:600;line-height:1.4}
+.month{padding-block:22px;border-top:3px solid var(--ink)}
+.month h3{font-size:clamp(1.375rem,2.4vw,1.75rem)}
+.month p{margin-top:8px;font-weight:600}
+.draws .names{columns:1}
+.draws .lead~.names{columns:2 240px}
+.draws .lead~.names li{font-size:clamp(1.125rem,1.8vw,1.3125rem);font-weight:800}
+.draws .names li::before{background:#fff;box-shadow:0 0 5px 3px #ffffff73}
+.draws .names small{color:inherit}
+
+/* Offer */
+.offer{padding:clamp(28px,3.6vw,44px) var(--gutter);background:var(--navy);color:#fff}
+.offer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 48px}
+.offer h2{flex:1 1 380px;max-width:25ch;font-size:clamp(1.5rem,3vw,2.125rem);line-height:1.15}
+.how{display:flex;align-items:stretch;font-weight:700}
+.how b{flex:none;display:grid;place-items:center;padding:12px 16px;border:2px solid #fff;white-space:nowrap}
+.how ul{display:flex;flex-wrap:wrap;align-content:center;gap:2px 18px;padding:12px 30px 12px 20px;background:var(--orange);color:var(--ink);clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+
+/* Prizes. The strings are long and get cut off at the top edge; "hidden" is for browsers without "clip". */
+.prizes{position:relative;isolation:isolate;overflow:hidden;overflow:clip;padding:0 var(--gutter) clamp(56px,7vw,92px);background:#ffefdc}
+.baubles{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.baubles li{--d:min(80vw,clamp(8.75rem,15.4vw,11rem));position:relative;flex:none;width:var(--d);height:var(--d);margin-top:var(--drop);border-radius:50%;text-align:center;font-size:.875rem;font-weight:700;line-height:1.2;box-shadow:0 18px 22px -16px #13246380}
+.baubles div{display:grid;place-content:center;justify-items:center;height:100%;padding:0 10%}
+.baubles b{font-size:clamp(2.375rem,4.4vw,3.25rem);font-weight:800;line-height:1;letter-spacing:-.03em}
+.baubles li::before{content:"";position:absolute;left:50%;bottom:calc(100% - 4px);width:28px;height:17px;margin-left:-14px;border-radius:5px 5px 2px 2px;background:linear-gradient(90deg,#a9742a,#ffe6b0 42%,#d9a44c 70%,#94611f)}
+.baubles li::after{content:"";position:absolute;left:50%;z-index:-1;bottom:calc(100% + 12px);width:2px;height:1400px;margin-left:-1px;background:#c9a26e}
+.baubles .big{--d:min(80vw,clamp(10.625rem,20vw,14.25rem));font-size:1.125rem}
+.baubles .big b{font-size:clamp(3.5rem,7vw,5.125rem)}
+.o{background:radial-gradient(circle at 34% 24%,#ffe0b8 0,#fbb260 16%,var(--orange) 42%,#e77f2c 74%,#c9601c 100%)}
+.n{background:radial-gradient(circle at 24% 13%,#6f82cf 0,#30479c 15%,var(--navy) 44%,#182a6b 76%,var(--night) 100%);color:#fff}
+.n b{color:var(--orange)}
+.w{background:radial-gradient(circle at 34% 24%,#fff 0,#fff 30%,#edf0f9 58%,#cfd6ea 84%,#b7c0db 100%)}
+
+/* Good to know */
+.know{padding:clamp(44px,5vw,64px) var(--gutter)}
+.know h2{font-size:clamp(1.625rem,3vw,2.25rem)}
+.know dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 40px;margin-top:26px}
+.know dt{font-weight:800;font-size:1.125rem}
+.know dd{margin-top:6px}
+
+footer{padding:0 var(--gutter) clamp(28px,3.4vw,40px)}
+footer .wrap{padding-top:clamp(28px,3.4vw,40px);border-top:2px solid #e4e8f5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}
+footer strong{display:block;font-size:1.25rem;font-weight:800;overflow-wrap:anywhere}
+footer p{margin-top:4px;font-size:.875rem;color:var(--soft)}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}
+footer nav a{padding-block:10px}
+footer img{display:block;width:136px;height:auto}
+
+/* Sizes are in em so that the layout also adapts when someone sets larger text in their browser */
+@media(max-width:72.5em){.know dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:53.75em){
+  .draws .wrap{grid-template-columns:minmax(0,1fr)}
+  .baubles{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:0 44px}
+  .baubles .big{grid-column:1/-1}
+  .baubles li{--drop:44px!important}
+  .baubles .n{font-size:.8125rem}
+}
+@media(min-width:53.8125em){
+  footer .wrap{flex-wrap:nowrap}
+  footer nav,footer img{flex-shrink:0}
+}
+@media(max-width:45em){
+  header nav{display:none}
+  .top{flex-direction:column;align-items:stretch}
+  .find{flex:none}
+  .weeks span{width:100%}
+}
+@media(max-width:35em){.know dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:21.875em){.baubles{grid-template-columns:1fr}}
+@media(max-width:18.75em){.how{flex-direction:column}}
+@media(forced-colors:active){.weeks a[aria-current]{forced-color-adjust:none;background:Highlight;color:HighlightText;border-color:Highlight}}
+
+/* Lights switch on one after another when the page opens */
+@keyframes on{0%{opacity:0}45%{opacity:1}65%{opacity:.35}100%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.glow{animation:on .45s var(--wait) both}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- DRAFT 3: delete this note and the line below it, to remove the bar at the top of the page. -->
+<aside class="draft" aria-label="Draft">Draft for review. Not an official page.</aside>
+
+<header>
+  <div class="wrap">
+    <a href="https://zw.liquidhome.tech" target="_top"><img src="assets/liquid-home.png" width="618" height="200" alt="Liquid Home"></a>
+    <nav aria-label="On this page">
+      <a href="#winners">Winners</a>
+      <a href="#grand-final">Grand Final Draw</a>
+      <a href="#prizes">Prizes</a>
+      <a href="#good-to-know">Good to know</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="scene" id="winners">
+  <svg id="art" aria-hidden="true" focusable="false"></svg>
+  <div class="house" id="house">
+    <img class="badge" src="assets/badge.png" width="640" height="362" alt="Christmas, On The House">
+    <h1>Congratulations to our winners</h1>
+    <p class="count" id="count">235 prizes, 235 lights. One comes on for every winner.</p>
+
+    <div class="panel">
+      <div class="top">
+        <div class="find" id="finder" hidden>
+          <label for="find">Find your name</label>
+          <input id="find" type="search" autocomplete="off" autocorrect="off" spellcheck="false">
+        </div>
+        <div aria-live="polite">
+          <h2 id="title">Our winners</h2>
+          <p class="sub" id="sub"></p>
+        </div>
+      </div>
+      <nav class="weeks" id="weeks" aria-label="Winners by week" hidden></nav>
+      <ul class="names" id="names"></ul>
+      <noscript><p>Please turn on JavaScript in your browser to see the winners.</p></noscript>
+      <p class="claim" id="claim" hidden><b>Is your name here?</b> We send every winner a notification. You have 30&nbsp;days, starting on the day we send it, to reply, verify your details and collect or redeem your prize. If you share a name with a winner, only the customer whose account was drawn wins the prize. Heard nothing? <a href="https://zw.myliquidhome.tech/contact-us" target="_top">Contact us</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="draws" id="grand-final">
+  <div class="wrap">
+    <div>
+      <h2>Grand Final Draw</h2>
+      <p class="lead" id="final-when">One last draw, held after the promotion closes on 28&nbsp;February&nbsp;2027. The winners will be listed right here.</p>
+      <ul class="names" id="final-names" hidden></ul>
+    </div>
+    <div>
+      <div class="month">
+        <h3>December monthly draw</h3>
+        <p id="december-when">Held after the end of December&nbsp;2026. Winners will be listed here.</p>
+        <ul class="names" id="december-names" hidden></ul>
+      </div>
+      <div class="month">
+        <h3>January monthly draw</h3>
+        <p id="january-when">Held after the end of January&nbsp;2027. Winners will be listed here.</p>
+        <ul class="names" id="january-names" hidden></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="offer">
+  <div class="wrap">
+    <h2 id="offer">Stand a chance to win your share of 235 prizes worth US$60,000</h2>
+    <div class="how" id="how">
+      <b>To win</b>
+      <ul><li>Connect</li><li>Upgrade</li><li>Reactivate</li><li>Renew</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="prizes" id="prizes" aria-label="Prizes">
+  <ul class="baubles wrap">
+    <li class="o big" style="--drop:56px"><div><b>200</b> Smartphones</div></li>
+    <li class="n" style="--drop:120px"><div><b>10</b> School fees vouchers, US$1,000 each</div></li>
+    <li class="w" style="--drop:72px"><div><b>10</b> PlayStation PS5 consoles</div></li>
+    <li class="o" style="--drop:132px"><div><b>10</b> Smart TVs</div></li>
+    <li class="n" style="--drop:84px"><div><b>5</b> Solar Home Systems</div></li>
+  </ul>
+</section>
+
+<section class="know" id="good-to-know">
+  <div class="wrap">
+    <h2>Good to know</h2>
+    <dl>
+      <div><dt>When it runs</dt><dd>1&nbsp;December&nbsp;2026 to 28&nbsp;February&nbsp;2027.</dd></div>
+      <div><dt>Who can win</dt><dd>Registered owners of a Liquid Home account with an entry in the draw. Entries come with qualifying packages. Accounts held by organisations, such as companies, trusts and partnerships, are not included.</dd></div>
+      <div><dt>On the day of the draw</dt><dd>Your account must be active, with no outstanding balance.</dd></div>
+      <div><dt>Terms and conditions</dt><dd>This is a summary. The full <span id="terms">terms and conditions</span> apply.</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong><a href="https://zw.liquidhome.tech" target="_top">zw.liquidhome.tech</a></strong>
+      <p>Promotion runs until 28&nbsp;February&nbsp;2027. Terms and conditions apply.</p>
+    </div>
+    <nav aria-label="Liquid Home">
+      <a href="https://zw.myliquidhome.tech/contact-us" target="_top">Contact us</a>
+      <a href="https://www.facebook.com/LiquidhomeZIM" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/liquidhomezim" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <img src="assets/liquid-home.png" width="618" height="200" alt="">
+  </div>
+</footer>
+
+<script>
+// Written in old-style JavaScript on purpose, so that it also runs in browsers too old for the main script below.
+var listStatus = document.getElementById('sub');
+listStatus.textContent = 'Loading the winners…';
+var listTimer = setTimeout(function () {
+  listStatus.textContent = 'The list is taking too long to load. Please refresh the page, or open it in another browser such as Chrome.';
+}, 12000);
+</script>
+<script>
+{
+const PRIZES = 235;
+const CLOSES = Date.UTC(2027, 1, 28, 22);   // midnight in Zimbabwe at the end of 28 February 2027
+const $ = id => document.getElementById(id);
+const scene = $('winners'), house = $('house'), art = $('art'), find = $('find');
+
+/* ---- Reading winners.js: a heading for each draw, with its names underneath ---- */
+
+// A date typed in any of the usual ways, such as 19 December 2026, 19th Dec, December 19, 2026 or 19/12/2026.
+const DAY = '\\d{1,2}(?:st|nd|rd|th)?';
+const MONTH = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\b';
+const DATE = new RegExp([
+  `\\b${DAY}(?:\\s+|[./-])?(?:of )?${MONTH}(?:\\.?,?\\s+20\\d\\d\\b|[./-](?:20)?\\d\\d\\b)?`,
+  `\\b${MONTH}\\.?\\s+${DAY}\\b(?:,?\\s+20\\d\\d\\b)?`,
+  '\\b\\d{1,4}[./-]\\d{1,2}[./-]\\d{2,4}\\b',
+].join('|'), 'i');
+
+// Tells a heading from a name. The date is set aside first, because it can hold the name of a month as well.
+// A heading that does not say which draw it is for counts as the next week.
+const readHeading = (first, line) => {
+  const text = first.replace(DATE, ' '), date = (DATE.exec(line) || [''])[0].replace(/\s+/g, '\u00a0');
+  const number = /\bw(?:ee)?k\W*(?:no\W*|number\W*)?(\d{1,2})\b/i.exec(text) || /\b(\d{1,2})(?:st|nd|rd|th)?\W+w(?:ee)?k\b/i.exec(text);
+  if (number) return {type: 'week', no: +number[1], date};
+  if (/\bgrand\W+(?:final|draw|prize)|\bfinale?\W+(?:draw|winners)|^\W*finals?\W*$/i.test(text)) return {type: 'final', no: 0, date};
+  if (/\b(?:draws?|winners|monthly)\b/i.test(text) && !/\bweekly\b/i.test(text)) {
+    const month = /\b(?:(dec)(?:ember)?|jan(?:uary)?)\b/i.exec(text);
+    if (month) return {type: month[1] ? 'december' : 'january', no: 0, date};
+  }
+  const onlyDate = date && /^(?:[^\p{L}]|\b(?:(?:mon|tues|wednes|thurs|fri|satur|sun)day|announced|date|on)\b)*$/iu.test(text);
+  if (onlyDate || /\b(?:w(?:ee)?k|weekly|draws?|winners|monthly)\b/i.test(text)) return {type: 'week', no: 0, date};
+};
+
+// Drops the bullets, numbers and invisible characters that come along when names are pasted from somewhere else.
+const tidy = text => text.replace(/^(?:[oqvüØ]\t|[^\p{L}])+/u, '').replace(/[^\p{L}\p{M}\p{N}.)]+$/u, '').replace(/\s+/g, ' ');
+
+const readList = text => {
+  const found = [];
+  let draw;
+  const vague = d => d.type === 'week' && !d.no;
+  for (const line of text.split(/[\n\v\u2028\u2029]/)) {
+    const [first, ...rest] = line.split('|');
+    const heading = readHeading(first, line), name = tidy(first);
+    if (heading) {
+      // A heading can take up two lines, such as "WEEK 2" with the date under it.
+      if (draw && !draw.people.length && (vague(heading) || vague(draw) || (heading.type === draw.type && heading.no === draw.no))) {
+        if (!vague(heading)) { draw.type = heading.type; draw.no = heading.no; }
+        if (!draw.date) draw.date = heading.date;
+      } else {
+        found.push(draw = {...heading, people: []});
+      }
+    } else if (name) {
+      // Names with no heading above them still show, as the newest week.
+      if (!draw) found.push(draw = {type: 'week', no: 0, date: '', people: []});
+      draw.people.push({name, won: rest.join('|').trim()});
+    }
+  }
+  return found.filter(d => d.people.length);
+};
+
+const fold = text => text.normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().toLowerCase();
+
+let weeks = [], draws = [], current = 0, lit = 0, opened = 0;
+
+/* ---- Showing names ---- */
+
+const fill = (list, entries) => {
+  list.replaceChildren(...entries.map(({name, note}) => {
+    const li = document.createElement('li');
+    li.textContent = name;
+    if (note) { const s = document.createElement('small'); s.textContent = note; li.append(s); }
+    return li;
+  }));
+  list.hidden = !entries.length;
+};
+
+const search = words => {
+  const everyone = draws.flatMap(d => d.people.map(p => ({name: p.name, note: [d.label, p.won].filter(Boolean).join(', ')})));
+  const exact = everyone.filter(({name}) => { const n = fold(name), joined = n.replace(/ /g, ''); return words.every(w => n.includes(w) || joined.includes(w)); });
+  if (exact.length) return [`${exact.length} ${exact.length === 1 ? 'winner' : 'winners'} found`, '', exact];
+  // People often type a middle name or a full first name that is not on the list, so look for the surname.
+  const near = everyone.filter(({name}) => {
+    const surname = name.replace(/(?:\W+\(.*|\W+(?:jr|jnr|sr|snr|i{2,3})\.?)$/i, '').split(' ').pop();
+    return fold(surname).split(' ').some(s => words.some(w => w.length > 2 && (s.startsWith(w) || s.endsWith(w))));
+  });
+  if (near.length) return ['No exact match', 'Winners with a similar surname:', near];
+  return ['No match for that name', 'Check the spelling, or try only your first name or only your surname. New names go up after each draw.', []];
+};
+
+const showWinners = () => {
+  const words = fold(find.value).split(' ').filter(w => w && !/^(mr|mrs|ms|miss|dr|prof|rev)$/.test(w));
+  const week = weeks[current];
+  const [title, sub, entries] = words.length ? search(words)
+    : week ? [`Week ${week.no} winners`, week.date && `Announced ${week.date}`, week.people.map(p => ({name: p.name, note: p.won}))]
+    : ['Our winners', 'Winners will be listed here after the first draw.', []];
+  $('title').textContent = title;
+  $('sub').textContent = sub;
+  fill($('names'), entries);
+  $('claim').hidden = !entries.length;
+  $('weeks').hidden = weeks.length < 2 || words.length > 0;
+  for (const a of $('weeks').querySelectorAll('a')) a.hash === `#week-${week.no}` ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+};
+
+// Each week has its own link, such as #week-2, so a post can point straight to it. The plain address shows the newest week.
+const pickWeek = () => {
+  const i = weeks.findIndex(w => location.hash === `#week-${w.no}`);
+  if (i >= 0 || !location.hash) { current = i >= 0 ? i : weeks.length - 1; find.value = ''; }
+};
+
+/* ---- The house and its lights: one light for every prize ---- */
+
+const BULB = 'M0-1C.75-.8.9.1 0 1.25C-.9.1-.75-.8 0-1Z';
+
+const draw = () => {
+  const S = scene.getBoundingClientRect(), B = house.getBoundingClientRect();
+  const W = B.width, top = B.top - S.top, bottom = top + B.height, cx = B.left - S.left + W / 2;
+  const slope = .365, soft = W * .02, line = W > 700 ? 6 : 4, half = W / 2 - line / 2, e = Math.min(44, W * .07);
+  const roof = x => top + slope * Math.hypot(x, soft);
+  const n = v => v.toFixed(1);
+  // Seconds until each light comes on. Counting from when the page opened means a redraw never restarts them.
+  const since = (performance.now() - opened) / 1000, pace = Math.min(.055, 4 / lit);
+
+  let edge = '';
+  for (let i = 0; i <= 160; i++) { const x = (half - e) * (i / 80 - 1); edge += `L${n(cx + x)} ${n(roof(x))}`; }
+  const base = bottom - line / 2, eave = roof(half);
+  const outline = `M${n(cx - half + e)} ${n(base)}Q${n(cx - half)} ${n(base)} ${n(cx - half)} ${n(base - e)}L${n(cx - half)} ${n(eave + e * .7)}Q${n(cx - half)} ${n(eave)} ${n(cx - half + e)} ${n(roof(half - e))}${edge}Q${n(cx + half)} ${n(eave)} ${n(cx + half)} ${n(eave + e * .7)}L${n(cx + half)} ${n(base - e)}Q${n(cx + half)} ${n(base)} ${n(cx + half - e)} ${n(base)}Z`;
+
+  // Five rows of lights, each the shape of the roof, spreading up from the house like a Wi-Fi signal.
+  const per = Math.round(PRIZES / 5), rows = [per, per + 1, per, per - 1];
+  rows.push(PRIZES - rows.reduce((a, b) => a + b));
+  const step = W / (Math.max(...rows) + .5), first = W > 700 ? 19 : 12, gap = (top - first - (W > 700 ? 14 : 9)) / 4;
+  const size = Math.min(7, Math.max(2.1, step * .29));
+  let wires = '', off = '', on = '', k = 0;
+  rows.forEach((count, r) => {
+    const lift = first + r * gap;
+    const bulbs = Array.from({length: count}, (_, j) => ({x: (j - (count - 1) / 2) * step, warm: j % 2}));
+    wires += `<path d="M${bulbs.map(({x}) => `${n(cx + x)} ${n(roof(x) - lift - size)}`).join('L')}"/>`;
+    for (const {x, warm} of bulbs.sort((a, b) => Math.abs(a.x) - Math.abs(b.x) || a.x - b.x)) {
+      const at = `translate(${n(cx + x)} ${n(roof(x) - lift)}) scale(${n(size)})`;
+      off += `<path d="${BULB}" transform="${at}"/>`;
+      if (k < lit) on += `<g class="glow" style="--wait:${(.3 + k * pace - since).toFixed(2)}s" transform="${at}"><circle r="2.9" fill="url(#halo)"/><path d="${BULB}" fill="${warm ? '#ffb04f' : '#fff3db'}"/></g>`;
+      k++;
+    }
+  });
+
+  art.innerHTML = `<defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2c4396"/><stop offset=".45" stop-color="#1a2d74"/><stop offset="1" stop-color="#13225c"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ffc46b" stop-opacity=".95"/><stop offset=".34" stop-color="#ff9d2e" stop-opacity=".42"/><stop offset=".66" stop-color="#ff8a1f" stop-opacity=".12"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient></defs>
+    <path id="outline" d="${outline}" fill="url(#wall)" stroke="#fff" stroke-width="${line}" stroke-linejoin="round"/>
+    <g fill="none" stroke="#4358a6" stroke-width="1">${wires}</g><g id="bulbs" fill="#5f74c4">${off}</g>${on}`;
+};
+
+/* ---- Start ---- */
+
+const start = () => {
+  clearTimeout(listTimer);
+  if (typeof window.WINNERS !== 'string') {
+    $('sub').textContent = 'The list could not load. Please refresh the page, or try again in a few minutes.';
+    $('names').hidden = true;
+  } else {
+    const found = readList(window.WINNERS);
+    weeks = found.filter(d => d.type === 'week');
+    // A missing or repeated week number becomes the next free one after the week above it.
+    const typed = new Set(weeks.map(w => w.no)), used = new Set();
+    let last = 0;
+    for (const w of weeks) {
+      if (!w.no || used.has(w.no)) { w.no = last + 1; while (typed.has(w.no) || used.has(w.no)) w.no++; }
+      used.add(last = w.no);
+      w.label = `Week ${w.no}`;
+    }
+    weeks.sort((a, b) => a.no - b.no);
+    draws = [...weeks];
+
+    let finalDone = false;
+    for (const [type, label] of [['december', 'December monthly draw'], ['january', 'January monthly draw'], ['final', 'Grand Final Draw']]) {
+      const parts = found.filter(d => d.type === type);
+      if (!parts.length) continue;
+      const people = parts.flatMap(d => d.people), date = parts[0].date;
+      draws.push({label, people});
+      $(`${type}-when`).textContent = `${date ? `Announced ${date}. ` : ''}Winners have 30\u00a0days to claim, starting on the day we send their notification.`;
+      fill($(`${type}-names`), people.map(p => ({name: p.name, note: p.won})));
+      if (type === 'final') finalDone = true;
+    }
+
+    const total = draws.reduce((sum, d) => sum + d.people.length, 0), tally = `${total} ${finalDone ? 'in all' : 'so far'}`;
+    lit = Math.min(PRIZES, total);
+    if (total > PRIZES) $('count').textContent = `${total} winners ${finalDone ? 'in all' : 'so far'}.`;
+    else if (total) $('count').textContent = `235 prizes, 235 lights. One ${finalDone ? 'came' : 'comes'} on for every winner: ${tally}.`;
+
+    const link = String(window.TERMS_LINK || '').trim();
+    if (link) {
+      const a = document.createElement('a');
+      a.href = /^(www\.|[\w-]+(\.[\w-]+)+\/)/i.test(link) ? `https://${link}` : link;   // in case https:// was left out
+      a.textContent = 'terms and conditions';
+      $('terms').replaceChildren(a);
+    }
+
+    const label = document.createElement('span');
+    label.textContent = 'Week';
+    $('weeks').replaceChildren(label, ...weeks.map(w => {
+      const a = document.createElement('a');
+      a.href = `#week-${w.no}`; a.textContent = w.no; a.setAttribute('aria-label', w.label);
+      return a;
+    }));
+
+    $('finder').hidden = false;
+    current = Math.max(0, weeks.length - 1);
+    pickWeek();
+    showWinners();
+    // The names push the lower sections down, so go back to the one that the link asked for.
+    const target = location.hash.length > 1 && $(location.hash.slice(1));
+    if (target) target.scrollIntoView({behavior: 'instant'});
+  }
+  opened = performance.now();
+  draw();
+};
+
+if (Date.now() >= CLOSES) {
+  $('offer').textContent = 'This promotion closed on 28\u00a0February\u00a02027';
+  $('how').hidden = true;
+}
+
+find.addEventListener('input', showWinners);
+addEventListener('hashchange', () => { if (weeks.length) { pickWeek(); showWinners(); } });
+
+// The house can move without changing size when the window does, so watch both.
+const watch = new ResizeObserver(draw);
+watch.observe(house);
+watch.observe(scene);
+
+// A new address each time, so that an updated list shows straight away and never comes from the browser's memory.
+const list = document.createElement('script');
+list.src = `winners.js?${Date.now()}`;
+list.onload = list.onerror = start;
+document.head.append(list);
+}
+</script>
+</body>
+</html>
