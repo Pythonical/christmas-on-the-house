@@ -415,6 +415,9 @@ const pickWeek = () => {
 
 const BULB = 'M0-1C.75-.8.9.1 0 1.25C-.9.1-.75-.8 0-1Z';
 
+const still = matchMedia('(prefers-reduced-motion:reduce)');
+let swing = null;   // moves the strings of lights to where they should be at a given time, in seconds
+
 const draw = () => {
   const S = scene.getBoundingClientRect(), B = house.getBoundingClientRect();
   const W = B.width, top = B.top - S.top, bottom = top + B.height, cx = B.left - S.left + W / 2;
@@ -434,15 +437,22 @@ const draw = () => {
   rows.push(PRIZES - rows.reduce((a, b) => a + b));
   const step = W / (Math.max(...rows) + .5), first = W > 700 ? 19 : 12, gap = (top - first - (W > 700 ? 14 : 9)) / 4;
   const size = Math.min(7, Math.max(2.1, step * .29));
+  // Each string hangs in loops between hooks along the roofline. An even number of loops keeps a hook at the peak.
+  const many = 8, deep = Math.min(13, gap * .46), loops = [];
   let wires = '', off = '', on = '', k = 0;
   rows.forEach((count, r) => {
-    const lift = first + r * gap;
-    const bulbs = Array.from({length: count}, (_, j) => ({x: (j - (count - 1) / 2) * step, warm: j % 2}));
-    wires += `<path d="M${bulbs.map(({x}) => `${n(cx + x)} ${n(roof(x) - lift - size)}`).join('L')}"/>`;
-    for (const {x, warm} of bulbs.sort((a, b) => Math.abs(a.x) - Math.abs(b.x) || a.x - b.x)) {
-      const at = `translate(${n(cx + x)} ${n(roof(x) - lift)}) scale(${n(size)})`;
-      off += `<path d="${BULB}" transform="${at}"/>`;
-      if (k < lit) on += `<g class="glow" style="--wait:${(.3 + k * pace - since).toFixed(2)}s" transform="${at}"><circle r="2.9" fill="url(#halo)"/><path d="${BULB}" fill="${warm ? '#ffb04f' : '#fff3db'}"/></g>`;
+    const lift = first + r * gap, wide = count * step / many;
+    const hook = i => { const x = (i - many / 2) * wide; return [cx + x, roof(x) - lift - size - deep / 2]; };
+    const string = Array.from({length: many}, (_, i) => ({a: hook(i), b: hook(i + 1), r, i, bulbs: []}));
+    loops.push(...string);
+    wires += '<path/>'.repeat(many);
+    // Winners' lights come on from the middle of the roof outwards.
+    const fromMiddle = j => Math.abs(j - (count - 1) / 2);
+    for (const j of [...Array(count).keys()].sort((a, b) => fromMiddle(a) - fromMiddle(b) || a - b)) {
+      const at = (j + .5) / count * many, i = Math.floor(at);
+      string[i].bulbs.push({k, u: at - i});
+      off += `<path d="${BULB}"/>`;
+      if (k < lit) on += `<g class="glow" style="--wait:${(.3 + k * pace - since).toFixed(2)}s"><circle r="2.9" fill="url(#halo)"/><path d="${BULB}" fill="${j % 2 ? '#ffb04f' : '#fff3db'}"/></g>`;
       k++;
     }
   });
@@ -451,8 +461,33 @@ const draw = () => {
     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2c4396"/><stop offset=".45" stop-color="#1a2d74"/><stop offset="1" stop-color="#13225c"/></linearGradient>
     <radialGradient id="halo"><stop stop-color="#ffc46b" stop-opacity=".95"/><stop offset=".34" stop-color="#ff9d2e" stop-opacity=".42"/><stop offset=".66" stop-color="#ff8a1f" stop-opacity=".12"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient></defs>
     <path id="outline" d="${outline}" fill="url(#wall)" stroke="#fff" stroke-width="${line}" stroke-linejoin="round"/>
-    <g fill="none" stroke="#4358a6" stroke-width="1">${wires}</g><g id="bulbs" fill="#5f74c4">${off}</g>${on}`;
+    <g id="wires" fill="none" stroke="#4358a6" stroke-width="1">${wires}</g><g id="bulbs" fill="#5f74c4">${off}</g>${on}`;
+
+  const lines = $('wires').children, dim = $('bulbs').children, glow = art.querySelectorAll('.glow');
+  swing = time => loops.forEach(({a: [ax, ay], b: [bx, by], r, i, bulbs}, q) => {
+    // Loops swing one after another as the breeze passes, and the breeze itself comes and goes.
+    const beat = time * 1.7 - i * .55 - r * .5, push = .62 + .38 * Math.sin(time * .43 - i * .2);
+    const lean = .75 * push * Math.sin(beat), tilt = 20 * push * Math.sin(beat - .5);
+    const dx = deep * Math.sin(lean), dy = deep * Math.cos(lean);
+    lines[q].setAttribute('d', `M${n(ax)} ${n(ay)}Q${((ax + bx) / 2 + 2 * dx).toFixed(2)} ${((ay + by) / 2 + 2 * dy).toFixed(2)} ${n(bx)} ${n(by)}`);
+    for (const {k, u} of bulbs) {
+      const sag = 4 * u * (1 - u);
+      const at = `translate(${(ax + (bx - ax) * u + dx * sag).toFixed(2)} ${(ay + (by - ay) * u + dy * sag).toFixed(2)}) rotate(${tilt.toFixed(1)}) scale(${n(size)}) translate(0 1)`;
+      dim[k].setAttribute('transform', at);
+      if (k < lit) glow[k].setAttribute('transform', at);
+    }
+  });
+  swing(still.matches ? 0 : performance.now() / 1000);
 };
+
+// The lights sway only while they are on screen, and stay still for anyone who has asked for less motion.
+let inView = true;
+new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; }).observe(art);
+const sway = now => {
+  if (swing && inView && !still.matches) swing(now / 1000);
+  requestAnimationFrame(sway);
+};
+requestAnimationFrame(sway);
 
 /* ---- Start ---- */
 
